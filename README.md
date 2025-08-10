@@ -1,70 +1,153 @@
-# Getting Started with Create React App
+# GestorPro - Control Empresarial
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📋 Descripción
 
-## Available Scripts
+Plataforma empresarial desarrollada en **React** para la administración integral de equipos comerciales y control de inventarios. Solución moderna que combina gestión de personal y seguimiento de productos con una interfaz intuitiva y responsive.
 
-In the project directory, you can run:
+## ✨ Características
 
-### `npm start`
+### 🧑‍💼 Administración de Personal
+- ✅ Registro de empleados con validación completa
+- ✅ Control de documentos de identidad
+- ✅ Panel de visualización responsive
+- ✅ Gestión segura de registros
+- ✅ Sincronización automática de datos
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 📦 Control de Inventario
+- ✅ Catálogo de productos con responsables asignados
+- ✅ Cálculos automáticos de valores
+- ✅ Validación de stock y precios
+- ✅ Dashboard con métricas generales
+- ✅ Seguimiento por responsable
+- ✅ Respaldo automático de información
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🎨 Interfaz de Usuario
+- ✅ Diseño moderno y responsive
+- ✅ Navegación por pestañas
+- ✅ Iconos de Font Awesome
+- ✅ Efectos hover y transiciones
+- ✅ Mensajes de error y confirmación
 
-### `npm test`
+## 🚀 Tecnologías Utilizadas
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React 18** - Framework principal
+- **Firebase Firestore** - Base de datos en tiempo real
+- **CSS3** - Estilos modernos con variables CSS
+- **Font Awesome** - Iconografía
+- **LocalStorage** - Persistencia local como fallback
 
-### `npm run build`
+## 📁 Estructura del Proyecto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+├── components/
+│   ├── VendedorModule.js     # Módulo de administración de personal
+│   ├── VendedorModule.css    # Estilos del módulo de personal
+│   ├── StockModule.js        # Módulo de control de inventario
+│   └── StockModule.css       # Estilos del módulo de inventario
+├── hooks/
+│   ├── useVendedores.js      # Hook para gestión de empleados
+│   └── useStock.js           # Hook para control de productos
+├── services/
+│   └── firebase.js           # Configuración de Firebase
+├── App.js                    # Componente principal
+├── App.css                   # Estilos globales
+└── index.js                  # Punto de entrada
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ⚙️ Instalación y Configuración
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1. Obtener el código fuente
+```bash
+git clone [url-del-repositorio]
+cd gestorpro-react
+```
 
-### `npm run eject`
+### 2. Instalar dependencias
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 3. Configurar Base de Datos
+1. Crear un proyecto en [Firebase Console](https://console.firebase.google.com/)
+2. Habilitar Firestore Database
+3. Obtener las credenciales del proyecto
+4. Actualizar `src/services/firebase.js` con tu configuración:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```javascript
+const firebaseConfig = {
+  apiKey: "tu-api-key",
+  authDomain: "tu-proyecto.firebaseapp.com",
+  projectId: "tu-proyecto-id",
+  storageBucket: "tu-proyecto.appspot.com",
+  messagingSenderId: "123456789",
+  appId: "tu-app-id"
+};
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 4. Ejecutar el proyecto
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+El proyecto se abrirá en `http://localhost:3000`
 
-## Learn More
+## 🔧 Scripts Disponibles
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- `npm start` - Ejecuta la aplicación en modo desarrollo
+- `npm run build` - Construye la aplicación para producción
+- `npm test` - Ejecuta las pruebas
+- `npm run eject` - Expone la configuración de webpack
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📱 Responsive Design
 
-### Code Splitting
+La aplicación está optimizada para diferentes dispositivos:
+- 📱 **Móviles** (< 480px)
+- 📱 **Tablets** (< 768px)
+- 💻 **Desktop** (> 768px)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎯 Funcionalidades Destacadas
 
-### Analyzing the Bundle Size
+### Hooks Especializados
+- **useVendedores**: Administra el estado y operaciones del personal
+- **useStock**: Controla el inventario y cálculos automáticos
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Sistema de Validación
+- Verificación de campos obligatorios
+- Control de formato de documentos
+- Validación de valores numéricos
+- Prevención de duplicados
 
-### Making a Progressive Web App
+### Almacenamiento Robusto
+- **Principal**: Firebase Firestore
+- **Respaldo**: LocalStorage automático
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🚀 Roadmap de Desarrollo
 
-### Advanced Configuration
+- [ ] Sistema de autenticación
+- [ ] Dashboard con métricas
+- [ ] Exportación de reportes
+- [ ] Filtros inteligentes
+- [ ] Notificaciones en tiempo real
+- [ ] Funcionalidad offline
+- [ ] Suite de testing completa
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🤝 Contribución
 
-### Deployment
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📄 Licencia
 
-### `npm run build` fails to minify
+Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 👨‍💻 Desarrollo
+
+**Equipo de Desarrollo** - Solución empresarial integral
+
+---
+
+🚀 **GestorPro** - Transformando la gestión empresarial
